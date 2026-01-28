@@ -1,0 +1,862 @@
+{
+  "advisor_of": {
+    "name": "advisor_of",
+    "desc": "",
+    "prompt_xy": "?x ?is an advisor for ?the ?y.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "ethnicity",
+      "organization",
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "agency_of": {
+    "name": "agency_of",
+    "desc": "",
+    "prompt_xy": "?x ?is an agency in ?the ?y.",
+    "domain": [
+      "event",
+      "location",
+      "misc",
+      "organization"
+    ],
+    "range": [
+      "location",
+      "other"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "agent_of": {
+    "name": "agent_of",
+    "desc": "",
+    "prompt_xy": "?x ?is an agent of ?the ?y.",
+    "domain": [
+      "organization",
+      "person"
+    ],
+    "range": [
+      "location",
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "appears_in": {
+    "name": "appears_in",
+    "desc": "",
+    "prompt_xy": "?x appeared in ?the ?y.",
+    "domain": [
+      "organization",
+      "person"
+    ],
+    "range": [
+      "event",
+      "organization"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "artifact_of": {
+    "name": "artifact_of",
+    "desc": "",
+    "prompt_xy": "?x was made by ?y.",
+    "domain": [
+      "misc"
+    ],
+    "range": [
+      "location",
+      "organization"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "award_received": {
+    "name": "award_received",
+    "desc": "",
+    "prompt_xy": "?x received ?the ?y ?award.",
+    "domain": [
+      "misc",
+      "organization",
+      "person"
+    ],
+    "range": [
+      "event",
+      "misc"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "based_in": {
+    "name": "based_in",
+    "desc": "",
+    "prompt_xy": "?x is based in ?the ?y.",
+    "domain": [
+      "ethnicity",
+      "event",
+      "location",
+      "misc",
+      "organization",
+      "person"
+    ],
+    "range": [
+      "location",
+      "other"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "brand_of": {
+    "name": "brand_of",
+    "desc": "",
+    "prompt_xy": "The ?x brand is owned by ?y.",
+    "domain": [
+      "organization"
+    ],
+    "range": [
+      "organization"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "character_in": {
+    "name": "character_in",
+    "desc": "",
+    "prompt_xy": "?x ?is a character in ?y.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "misc"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "child_of": {
+    "name": "child_of",
+    "desc": "",
+    "prompt_xy": "?x is the child of ?y.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "citizen_of": {
+    "name": "citizen_of",
+    "desc": "",
+    "prompt_xy": "?x is a citizen of ?the ?y.",
+    "domain": [
+      "organization",
+      "person"
+    ],
+    "range": [
+      "location",
+      "other"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "coach_of": {
+    "name": "coach_of",
+    "desc": "",
+    "prompt_xy": "?x coached ?the ?y ?team.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "organization",
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "created_by": {
+    "name": "created_by",
+    "desc": "",
+    "prompt_xy": "?x was created by ?y.",
+    "domain": [
+      "misc",
+      "organization",
+      "person"
+    ],
+    "range": [
+      "location",
+      "misc",
+      "organization",
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "directed_by": {
+    "name": "directed_by",
+    "desc": "",
+    "prompt_xy": "?x was directed by ?y.",
+    "domain": [
+      "misc",
+      "person"
+    ],
+    "range": [
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "event_in": {
+    "name": "event_in",
+    "desc": "",
+    "prompt_xy": "?The ?x took place in ?the ?y.",
+    "domain": [
+      "event",
+      "location",
+      "misc",
+      "organization"
+    ],
+    "range": [
+      "location"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "founder_of": {
+    "name": "founder_of",
+    "desc": "",
+    "prompt_xy": "?x founded ?the ?y.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "organization"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "gpe": {
+    "name": "gpe",
+    "desc": "",
+    "prompt_xy": "?The ?x ?is from ?y.",
+    "domain": [
+      "other"
+    ],
+    "range": [
+      "location",
+      "organization"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "head_of": {
+    "name": "head_of",
+    "desc": "",
+    "prompt_xy": "?x ?is the head of ?the ?y.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "ethnicity",
+      "event",
+      "location",
+      "misc",
+      "organization",
+      "other",
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "head_of_gov": {
+    "name": "head_of_gov",
+    "desc": "",
+    "prompt_xy": "?x ?is the head of government of ?the ?y.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "location"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "head_of_state": {
+    "name": "head_of_state",
+    "desc": "",
+    "prompt_xy": "?x ?is the head of state of ?the ?y.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "location"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "in": {
+    "name": "in",
+    "desc": "",
+    "prompt_xy": "?x is in ?the ?y.",
+    "domain": [
+      "location",
+      "misc",
+      "organization",
+      "other"
+    ],
+    "range": [
+      "location"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "institution_of": {
+    "name": "institution_of",
+    "desc": "",
+    "prompt_xy": "?The ?x is an institution of ?the ?y.",
+    "domain": [
+      "organization"
+    ],
+    "range": [
+      "organization",
+      "other"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "is_meeting": {
+    "name": "is_meeting",
+    "desc": "",
+    "prompt_xy": "?The ?x met with ?the ?y.",
+    "domain": [
+      "organization",
+      "person"
+    ],
+    "range": [
+      "organization",
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "law_of": {
+    "name": "law_of",
+    "desc": "",
+    "prompt_xy": "?The ?x ?is a law in ?the ?y.",
+    "domain": [
+      "misc"
+    ],
+    "range": [
+      "location",
+      "organization"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "mayor_of": {
+    "name": "mayor_of",
+    "desc": "",
+    "prompt_xy": "?x ?is the mayor of ?y.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "location"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "member_of": {
+    "name": "member_of",
+    "desc": "",
+    "prompt_xy": "?x is a member of ?the ?y.",
+    "domain": [
+      "organization",
+      "person"
+    ],
+    "range": [
+      "ethnicity",
+      "event",
+      "location",
+      "misc",
+      "organization",
+      "other",
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "minister_of": {
+    "name": "minister_of",
+    "desc": "",
+    "prompt_xy": "?x is a minister in ?the ?y.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "location",
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "ministry_of": {
+    "name": "ministry_of",
+    "desc": "",
+    "prompt_xy": "?The ?x ?is a ministry in ?the ?y.",
+    "domain": [
+      "organization"
+    ],
+    "range": [
+      "location"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "parent_of": {
+    "name": "parent_of",
+    "desc": "",
+    "prompt_xy": "?x is one of ?y's parents.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "part_of": {
+    "name": "part_of",
+    "desc": "",
+    "prompt_xy": "?The ?x is a part of ?the ?y.",
+    "domain": [
+      "organization"
+    ],
+    "range": [
+      "organization",
+      "other"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "played_by": {
+    "name": "played_by",
+    "desc": "",
+    "prompt_xy": "?x ?is played by ?y.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "player_of": {
+    "name": "player_of",
+    "desc": "",
+    "prompt_xy": "?x plays for ?the ?y ?team.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "event",
+      "organization"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "plays_in": {
+    "name": "plays_in",
+    "desc": "",
+    "prompt_xy": "?x played in ?y.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "misc"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "present_in": {
+    "name": "present_in",
+    "desc": "",
+    "prompt_xy": "?x ?is present in ?y.",
+    "domain": [
+      "ethnicity",
+      "other"
+    ],
+    "range": [
+      "location"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "product_of": {
+    "name": "product_of",
+    "desc": "",
+    "prompt_xy": "?The ?x is a product from ?y.",
+    "domain": [
+      "misc",
+      "organization"
+    ],
+    "range": [
+      "organization",
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "publisher": {
+    "name": "publisher",
+    "desc": "",
+    "prompt_xy": "?x was published by ?y.",
+    "domain": [
+      "misc"
+    ],
+    "range": [
+      "organization"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "royalty_of": {
+    "name": "royalty_of",
+    "desc": "",
+    "prompt_xy": "?x is royalty in ?the ?y.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "location"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "sanctions": {
+    "name": "sanctions",
+    "desc": "",
+    "prompt_xy": "?x placed sanctions on ?y.",
+    "domain": [
+      "organization"
+    ],
+    "range": [
+      "location"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "sibling": {
+    "name": "sibling",
+    "desc": "",
+    "prompt_xy": "?x is ?y's ?sibling.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "signed_by": {
+    "name": "signed_by",
+    "desc": "",
+    "prompt_xy": "?The ?x was signed by ?the ?y.",
+    "domain": [
+      "misc"
+    ],
+    "range": [
+      "location",
+      "organization",
+      "other",
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "spokesperson_of": {
+    "name": "spokesperson_of",
+    "desc": "",
+    "prompt_xy": "?x ?is a spokesperson for ?the ?y.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "location",
+      "organization",
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "spouse_of": {
+    "name": "spouse_of",
+    "desc": "",
+    "prompt_xy": "?x is ?y's ?spouse.",
+    "domain": [
+      "person"
+    ],
+    "range": [
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "vs": {
+    "name": "vs",
+    "desc": "",
+    "prompt_xy": "?x competed against ?y.",
+    "domain": [
+      "organization",
+      "person"
+    ],
+    "range": [
+      "organization",
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  },
+  "won_vs": {
+    "name": "won_vs",
+    "desc": "",
+    "prompt_xy": "?x was victorious over ?y.",
+    "domain": [
+      "organization",
+      "person"
+    ],
+    "range": [
+      "organization",
+      "person"
+    ],
+    "reflexive": "false",
+    "irreflexive": "true",
+    "symmetric": "false",
+    "antisymmetric": "false",
+    "transitive": "false",
+    "implied_by": [],
+    "tokens": []
+  }
+}

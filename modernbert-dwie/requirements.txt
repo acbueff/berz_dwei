@@ -1,0 +1,9 @@
+torch>=2.5.1
+transformers>=4.48
+flash-attn==2.7.4.post1
+matplotlib
+seaborn
+pandas
+scipy
+numpy
+tqdm
