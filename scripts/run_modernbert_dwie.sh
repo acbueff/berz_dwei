@@ -7,8 +7,8 @@
 #SBATCH --mem=64G
 #SBATCH --time=48:00:00
 #SBATCH -J modernbert-dwie
-#SBATCH -o /home/x_anbue/RileyLM/logs/modernbert_dwie_%j.out
-#SBATCH -e /home/x_anbue/RileyLM/logs/modernbert_dwie_%j.err
+#SBATCH -o /home/x_anbue/berz_dwei/logs/modernbert_dwie_%j.out
+#SBATCH -e /home/x_anbue/berz_dwei/logs/modernbert_dwie_%j.err
 
 set -euo pipefail
 
@@ -27,7 +27,7 @@ set -euo pipefail
 
 # === CONFIGURATION ===
 # Adjust this path to where the repo is located on Berzelius
-PROJECT_DIR="/home/x_anbue/RileyLM"
+PROJECT_DIR="/home/x_anbue/berz_dwei"
 LOGS_DIR="${PROJECT_DIR}/logs"
 
 # === Environment Setup ===

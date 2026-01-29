@@ -7,14 +7,14 @@
 #SBATCH --mem=64G
 #SBATCH --time=48:00:00
 #SBATCH -J dwie
-#SBATCH -o /home/x_anbue/RileyLM/logs/dwie_%j.out
-#SBATCH -e /home/x_anbue/RileyLM/logs/dwie_%j.err
+#SBATCH -o /home/x_anbue/berz_dwei/logs/dwie_%j.out
+#SBATCH -e /home/x_anbue/berz_dwei/logs/dwie_%j.err
 
 set -euo pipefail
 
 # ModernBERT on DWIE dataset (can run in parallel with dwieshred)
 
-PROJECT_DIR="/home/x_anbue/RileyLM"
+PROJECT_DIR="/home/x_anbue/berz_dwei"
 mkdir -p "${PROJECT_DIR}/logs"
 
 export HF_TOKEN="${HF_TOKEN:-}"
